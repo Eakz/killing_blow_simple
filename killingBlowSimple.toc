@@ -1,0 +1,8 @@
+## Interface: 100207
+## Title: Killing Blow Sound
+## Notes: Plays a sound and emote on PvP killing blow
+## Author: You
+## Version: 1.1
+## SavedVariables: KBDB
+
+KillingBlowSound.lua
