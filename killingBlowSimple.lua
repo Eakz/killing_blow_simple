@@ -66,3 +66,19 @@ UIDropDownMenu_Initialize(soundDropDown, function(self)
         UIDropDownMenu_AddButton(info)
     end
 end)
+
+local emoteLabel = panel:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+emoteLabel:SetPoint("TOPLEFT", soundDropDown, "BOTTOMLEFT", 16, -20)
+emoteLabel:SetText("Emote (without target):")
+
+local emoteBox = CreateFrame("EditBox", nil, panel, "InputBoxTemplate")
+emoteBox:SetSize(200, 30)
+emoteBox:SetPoint("TOPLEFT", emoteLabel, "BOTTOMLEFT", 0, -5)
+emoteBox:SetAutoFocus(false)
+emoteBox:SetText(KBDB.emote or "")
+
+emoteBox:SetScript("OnEnterPressed", function(self)
+    KBDB.emote = self:GetText()
+    self:ClearFocus()
+end)
+
