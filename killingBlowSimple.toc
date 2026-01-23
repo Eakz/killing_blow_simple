@@ -1,7 +1,7 @@
 ## Interface: 100207
 ## Title: Killing Blow Sound
 ## Notes: Plays a sound and emote on PvP killing blow
-## Author: You
+## Author: EakzIT
 ## Version: 1.1
 ## SavedVariables: KBDB
 
